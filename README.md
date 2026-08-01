@@ -1,4 +1,4 @@
-I. PROBLEM STATEMENT
+PROBLEM STATEMENT
 
 Designing and synchronizing drone light shows involves generating visually appealing
 patterns and optimizing flight paths to ensure efficiency, precision, and safety. However,
